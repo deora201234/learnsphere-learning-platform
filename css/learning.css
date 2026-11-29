@@ -81,3 +81,25 @@ button:focus-visible, a:focus-visible { outline: 3px solid #c7baff; outline-offs
 .choice-card:disabled { opacity:1; border-color:#30394d; background:#141a26; color:#c6ccdb; }
 .choice-card:disabled small,.choice-card:disabled span { color:#b7c0d1; }
 .choice-card:disabled .availability { color:#e8c47d; }
+.spoken-card{padding:20px;border:1px solid #30394d;border-radius:16px;background:#111a29}
+.spoken-card h3{margin-top:0}
+.lesson-visual img{width:100%;height:auto;display:block;border-radius:12px;background:#fff}
+.lesson-visual figcaption small{display:block;margin-top:8px}
+.visual-explainer{align-self:start;display:grid;gap:14px;padding:26px;border:1px solid #354056;border-radius:18px;background:linear-gradient(145deg,#171e31,#111a29);color:#e9edf7}
+.visual-explainer p{color:#bdc6d9;line-height:1.65;margin:0}
+.visual-mark{display:grid;place-items:center;width:76px;height:76px;border-radius:24px;background:color-mix(in srgb,var(--accent,#a493ff) 20%,transparent);color:var(--accent,#a493ff);font-size:1.8rem;font-weight:800}
+.visual-heading{font-size:.68rem;font-weight:800;letter-spacing:.12em;color:var(--accent,#a493ff)}
+.visual-map{display:grid;gap:8px}
+.visual-node{display:grid;grid-template-columns:32px minmax(0,1fr);align-items:center;gap:10px;padding:12px;border:1px solid #354056;border-radius:12px;background:color-mix(in srgb,var(--accent,#a493ff) 10%,#111a29)}
+.visual-node span{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--accent,#a493ff);color:#141321;font-size:.72rem;font-weight:800}
+.visual-node strong{font-size:.87rem;line-height:1.35}
+.visual-caption{font-size:.78rem;color:#bdc6d9;line-height:1.5}
+.voice-speed{display:flex;align-items:center;gap:8px;color:#bdc6d9;font-size:.82rem}
+.lesson-visual figcaption a{color:var(--accent,#a493ff)}
+html[data-mode="light"] .spoken-card,html[data-mode="light"] .visual-explainer{color:#27263a;background:#fff;border-color:#deddeb}
+html[data-mode="light"] .visual-explainer p,html[data-mode="light"] .voice-speed{color:#606279}
+html[data-mode="light"] .visual-mark{background:color-mix(in srgb,var(--accent) 15%,white)}
+html[data-mode="light"] .visual-node{background:color-mix(in srgb,var(--accent) 8%,white);border-color:#deddeb}
+html[data-mode="light"] .visual-caption{color:#606279}
+html[data-mode="light"] .lesson-visual figcaption a{color:#5140b9}
+@media(max-width:720px){.visual-explainer{max-width:460px}}

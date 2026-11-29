@@ -13,6 +13,7 @@
 <body class="learning-page">
   <header class="site-header learning-header">
     <a class="brand" href="index.html" aria-label="LearnSphere home"><span class="brand-mark">L</span><span>LearnSphere</span></a>
+    <div class="theme-controls" aria-label="Display preferences"><label><span class="sr-only">Colour theme</span><select data-palette aria-label="Colour theme"><option value="violet">Violet</option><option value="ocean">Ocean</option><option value="forest">Forest</option><option value="sunset">Sunset</option></select></label><button type="button" data-mode-toggle aria-pressed="false">☀ Light</button></div>
     <a class="header-cta" href="index.html">Back to home <span>↗</span></a>
   </header>
   <main class="learning-shell">
@@ -20,12 +21,13 @@
     <section class="journey-intro" aria-labelledby="journey-title">
       <div class="section-kicker">YOUR LEARNING JOURNEY</div>
       <h1 id="journey-title">Let's find your <span>next lesson.</span></h1>
-      <p>Choose a route through the starter catalogue. Your choices stay in this browser tab only.</p><p class="mapping-note">Most Cambridge IGCSE courses are taught over two years. Choose IGCSE 1 or IGCSE 2 based on where you are in your course.</p>
+      <p>Choose a route through the Cambridge IGCSE Biology topic map. Your choices stay in this browser tab only.</p><p class="mapping-note">Biology maps all 21 topics shared by the 2026–2028 and 2029 Cambridge IGCSE 0610 syllabuses. Each topic has one introductory lesson and quick check; fuller Core, Supplement and practical coverage is still being developed.</p>
     </section>
     <nav class="journey-progress" aria-label="Learning journey steps" id="journey-progress"></nav>
     <section class="journey-card" id="journey-panel" aria-live="polite" aria-busy="false"></section>
     <p class="prototype-note">Starter content is original demonstration material. It is not official Cambridge teaching material or exam advice.</p>
   </main>
   <footer class="site-footer"><div><span class="brand-mark small">L</span><strong>LearnSphere</strong><p>A useful first step, with more learning paths to come.</p></div><div class="footer-links"><a href="index.html">Home</a><a href="index.html#subjects">Subjects</a></div></footer>
+  <script src="js/theme.js"></script>
 </body>
 </html>

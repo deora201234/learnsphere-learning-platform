@@ -1,37 +1,32 @@
 # LearnSphere · Universal Learning Platform
 
-LearnSphere is an early, student-friendly learning platform project. The first release focuses on a working Cambridge IGCSE starter journey rather than claiming the full long-term vision is already built.
+LearnSphere is an early student-friendly learning platform. This release maps all 21 content topics in Cambridge IGCSE Biology (0610). Each topic has one original introductory lesson and a quick check.
 
-## What works in this release
+## What works
 
-- A responsive, dark student-facing homepage links into the guided learning route.
-- Choose Cambridge IGCSE, IGCSE 1 or IGCSE 2, a subject, a chapter, and a lesson. IGCSE 1/2 label the course parts; schools may schedule the course differently.
-- Two original Biology starter chapters include spoken browser playback, written explanations, simple diagrams, and a one-question practice check.
-- The selected route is kept in the current browser tab only. There is no account or cloud sync.
-- Subjects without lesson content are labelled as planned.
+- Homepage to Cambridge IGCSE → IGCSE 1 or IGCSE 2 → Biology → chapter → topic lesson.
+- All 21 Biology syllabus topics are represented in five chapters.
+- Lesson audio reads exactly the complete visible explanation. The visible transcript is the source of truth.
+- Browser voice speed can be adjusted or stopped.
+- Every topic has a question with answer feedback.
+- Both pages have four accent palettes and a Light/Dark switch; the choice is saved in this browser.
+- One topic uses a linked Wikimedia Commons science diagram with attribution and licence.
+- The selected learning route is saved in this browser tab only. There is no account or cloud sync.
 
-## What is not included yet
+## Biology coverage
 
-There is no AI tutor, login, database, cloud sync, upload analysis, adaptive planner, parent dashboard, past-paper library, or career/university recommendation system. The homepage's dashboard and practice cards are visual previews. The Biology lessons are original demonstrations and are not official Cambridge material or exam advice.
+This is a first teaching pass: all 21 topic headings are mapped and each has an original concise overview and one check. It is not yet a complete lesson library for every Core and Supplement learning objective, practical skill, or exam question. Cambridge syllabus versions can change, so check the relevant syllabus year with your teacher. Cambridge owns its syllabus; LearnSphere is independent and is not endorsed by Cambridge International.
+
+The 21 topic headings are shared by Cambridge IGCSE Biology 0610 for 2026–2028 (version 2, December 2025) and the 2029 syllabus (version 1, September 2026). The 2029 syllabus says there are no significant changes affecting teaching. Detailed objective-by-objective coverage still needs a versioned review.
+
+## Not included yet
+
+There is no AI tutor, login, database, cloud sync, learner upload analysis, adaptive planner, parent dashboard, complete past-paper library, or career/university recommendation system. Other subjects remain planned.
 
 ## Run locally
 
-Open `index.html` in a modern browser. No build or install step is needed. For local speech playback, use a browser that supports the Web Speech API; written lesson content remains available if speech is unavailable.
+Open `index.html` in a modern browser. No build step is needed. Speech uses the browser Web Speech API; lesson text stays available if speech is unsupported.
 
-## Project structure
+## Images and licence
 
-- `index.html` — homepage
-- `learning.html` — guided learning journey
-- `js/catalogue.js` — sample programme, level, subject, chapter, and lesson data
-- `js/learning.js` — journey state and lesson interactions
-- `css/` — homepage and journey styles
-- `docs/product-blueprint.md` — long-term product direction and build sequence
-- `docs/v1-scope.md` — what this first release includes and excludes
-
-## Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) before opening a change. Do not add private learner information, API keys, or copyrighted course material. Catalogue entries should identify authoritative sources and permitted use.
-
-## License
-
-This project is licensed under the MIT License; see [LICENSE](LICENSE).
+The Biology diagram links to its Wikimedia Commons file page. See [ASSET-CREDITS.md](ASSET-CREDITS.md) for the attribution. This project is MIT licensed; see [LICENSE](LICENSE).
