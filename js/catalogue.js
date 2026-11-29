@@ -1,8 +1,8 @@
 window.LEARNSPHERE_CATALOGUE = {
   programmes: [{ id: 'cambridge-igcse', name: 'Cambridge IGCSE', status: 'starter' }],
   levels: [
-    { id: 'year-10', name: 'Year 10', detail: 'IGCSE study level' },
-    { id: 'year-11', name: 'Year 11', detail: 'IGCSE study level' }
+    { id: 'igcse-1', name: 'IGCSE 1', detail: 'First part of the IGCSE course' },
+    { id: 'igcse-2', name: 'IGCSE 2', detail: 'Second part of the IGCSE course' }
   ],
   subjects: [
     { id: 'biology', name: 'Biology', icon: '⌁', status: 'starter', summary: 'Explore living systems through clear explanations and diagrams.' },

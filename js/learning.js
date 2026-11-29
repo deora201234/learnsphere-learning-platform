@@ -2,7 +2,7 @@
   const catalogue = window.LEARNSPHERE_CATALOGUE;
   const panel = document.querySelector('#journey-panel');
   const progress = document.querySelector('#journey-progress');
-  const stepNames = ['Curriculum', 'Level', 'Subject', 'Chapter', 'Lesson'];
+  const stepNames = ['Curriculum', 'IGCSE course', 'Subject', 'Chapter', 'Lesson'];
   const saved = sessionStorage.getItem('learnsphere-path');
   const state = saved ? JSON.parse(saved) : { step: 0, curriculum: null, level: null, subject: null, chapter: null, lesson: null };
   let selectedAnswer = null;
@@ -48,12 +48,12 @@
     if (state.step === 0) {
       frame('Choose your curriculum', 'Start with the programme this learning path is built for.', `<div class="choice-grid">${card({ id: 'cambridge-igcse', name: 'Cambridge IGCSE', detail: 'Starter catalogue' }, 'Starter path')}</div>`, false, 'Continue');
     } else if (state.step === 1) {
-      frame('Choose your level', 'Select the school year that best matches where you are studying.', `<div class="choice-grid">${catalogue.levels.map((item) => card(item, item.detail)).join('')}</div>`);
+      frame('Choose your course part', 'Choose IGCSE 1 or IGCSE 2 based on where you are in your course.', `<div class="choice-grid">${catalogue.levels.map((item) => card(item, item.detail)).join('')}</div>`);
     } else if (state.step === 2) {
       frame('Choose a subject', 'Biology has starter lessons today. Other subjects are listed so we can grow the catalogue honestly.', `<div class="choice-grid">${catalogue.subjects.map((item) => card(item, item.status === 'starter' ? 'Starter lessons available' : 'Planned · not available yet', item.status === 'starter' ? 'available' : 'planned')).join('')}</div>`);
     } else if (state.step === 3) {
       const chapters = catalogue.chapters.filter((item) => item.subjectId === state.subject);
-      frame('Choose a chapter', `Pick a Biology chapter for ${escapeHtml(findById(catalogue.levels, state.level)?.name || 'your level')}.`, `<div class="choice-grid">${chapters.map((item) => card(item, '2 starter lessons')).join('')}</div>`);
+      frame('Choose a chapter', `Pick a Biology chapter for ${escapeHtml(findById(catalogue.levels, state.level)?.name || 'your course stage')}.`, `<div class="choice-grid">${chapters.map((item) => card(item, '1 starter lesson')).join('')}</div>`);
     } else if (state.step === 4) {
       const lessons = catalogue.lessons.filter((item) => item.chapterId === state.chapter);
       frame('Choose a lesson', 'Short, focused lessons combine a spoken explanation, a visual and a quick check.', `<div class="choice-grid">${lessons.map((item) => card(item, `${item.duration} · starter lesson`)).join('')}</div>`);

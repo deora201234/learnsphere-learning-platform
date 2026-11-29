@@ -46,3 +46,38 @@ button:focus-visible, a:focus-visible { outline: 3px solid #c7baff; outline-offs
 .prototype-note { max-width: 750px; margin: 18px auto 0; color: #777f93; font-size: .8rem; text-align: center; }
 @media (max-width: 720px) { .learning-shell { width: min(100% - 28px, 600px); padding-top: 20px; } .journey-progress { gap: 7px; } .journey-progress button { padding: 9px 12px; } .lesson-layout { grid-template-columns: 1fr; } .lesson-visual { order: -1; max-width: 460px; } .journey-card { border-radius: 18px; } }
 @media (prefers-reduced-motion: reduce) { .choice-card { transition: none; } }
+
+.learning-page { background:#090c13; color:#f2f4fb; }
+.learning-page .site-header { background:rgba(9,12,19,.94); border-color:#293145; }
+.learning-page .site-footer { background:#090c13; color:#f2f4fb; }
+.learning-page .site-footer p,.learning-page .footer-links { color:#9aa3b9; }
+.journey-intro h1,.journey-card h2,.journey-card h3 { color:#f3f5fb; }
+.journey-intro p,.journey-card .step-description,.step-description { color:#bbc3d4; }
+.mapping-note { max-width:650px; margin-top:8px; color:#9ba6bd !important; font-size:.86rem !important; }
+.journey-progress button { color:#bec5d6; background:#121826; border-color:#323b51; }
+.journey-progress button[aria-current="step"] { color:#fbfaff; border-color:#a493ff; background:#27213f; }
+.journey-progress button.is-done { color:#c5f0dc; border-color:#39745c; }
+.journey-card { color:#e9edf7; border-color:#30394d; background:linear-gradient(145deg,#151c2b,#0e131e 80%); }
+.choice-card { color:#f3f5fb; background:#171f2e; border-color:#38445c; }
+.choice-card:hover:not(:disabled),.choice-card:focus-visible { border-color:#b5a8ff; }
+.choice-card small,.choice-card span { color:#bdc6d9; }
+.choice-card .availability { color:#9de3bd; }
+.journey-actions button,.lesson-button,.answer-option { color:#f2f4fb; background:#192233; border-color:#39445a; }
+.journey-actions .continue-button,.lesson-button.primary { background:linear-gradient(115deg,#806aff,#a493ff); color:#11131a; }
+.lesson-copy { color:#d7dcea; }
+.lesson-copy h3 { color:#fff; }
+.lesson-callout { color:#e9e5ff; border-left-color:#a493ff; background:#211d37; }
+.lesson-visual { border-color:#354056; background:#101725; }
+.lesson-visual figcaption,.audio-controls p { color:#bdc6d9; }
+.audio-controls,.lesson-check { border-color:#303a50; background:#111a29; }
+.answer-option[aria-pressed="true"] { color:#fff; background:#282243; border-color:#aa9aff; }
+.answer-feedback { color:#cad1df; }
+.answer-feedback.correct { color:#9de3bd; }
+.answer-feedback.incorrect { color:#ffc09c; }
+.completion-panel { color:#e6fff2; background:#12251e; border-color:#3f8767; }
+.back-link { color:#c6cce0; }
+.prototype-note { color:#a1abc0; }
+@media(max-width:720px) { .journey-card { padding:22px 16px; } .choice-grid { grid-template-columns:1fr; } .journey-actions { align-items:stretch; } .journey-actions button { max-width:100%; } }
+.choice-card:disabled { opacity:1; border-color:#30394d; background:#141a26; color:#c6ccdb; }
+.choice-card:disabled small,.choice-card:disabled span { color:#b7c0d1; }
+.choice-card:disabled .availability { color:#e8c47d; }

@@ -4,8 +4,8 @@ LearnSphere is an early, student-friendly learning platform project. The first r
 
 ## What works in this release
 
-- The homepage links into a guided learning route.
-- Choose Cambridge IGCSE, Year 10 or Year 11, a subject, a chapter, and a lesson.
+- A responsive, dark student-facing homepage links into the guided learning route.
+- Choose Cambridge IGCSE, IGCSE 1 or IGCSE 2, a subject, a chapter, and a lesson. IGCSE 1/2 label the course parts; schools may schedule the course differently.
 - Two original Biology starter chapters include spoken browser playback, written explanations, simple diagrams, and a one-question practice check.
 - The selected route is kept in the current browser tab only. There is no account or cloud sync.
 - Subjects without lesson content are labelled as planned.
